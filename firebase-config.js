@@ -3,13 +3,13 @@
 // Replace the six "PASTE_HERE" values with your own. Keep the word "export".
 // (These settings are not secret. Your security rules protect the data.)
 export const firebaseConfig = {
-  apiKey: "AIzaSyAB-pt7vCwHbxgcA9QmBDPHBCaCCtZ8YWY",
-  authDomain: "lost-found-shree.firebaseapp.com",
-  projectId: "lost-found-shree",
-  storageBucket: "lost-found-shree.firebasestorage.app",
-  messagingSenderId: "1045329204816",
-  appId: "1:1045329204816:web:b564ad13060fad180b2355",
-  measurementId: "G-9HCQL5X9EX"
+  apiKey: "AIzaSyBjBl-bZqJMBqMfguiN66BpgCyCJpY6QFw",
+  authDomain: "lost-and-found-503d2.firebaseapp.com",
+  projectId: "lost-and-found-503d2",
+  storageBucket: "lost-and-found-503d2.firebasestorage.app",
+  messagingSenderId: "1054779280997",
+  appId: "1:1054779280997:web:9a28a6b9691879266c408c",
+  measurementId: "G-8908JZRRTV"
 };
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
 // Change false to true AFTER you add GEMINI_API_KEY in Vercel and redeploy.
